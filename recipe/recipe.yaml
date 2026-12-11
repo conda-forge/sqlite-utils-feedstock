@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqlite-utils
-  version: "4.2.2"
+  version: "4.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 5c54dc4d77260b44e8d0ccf4461c321c40ca1451dd6b6a63398ed058722aff13
+  sha256: 2a53f1d7942c5cc7d8cc4d1cc75007d348c9741e3f86aee757f2bc095c97c92c
 
 build:
   number: 0
